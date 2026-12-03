@@ -62,6 +62,7 @@ Using given equation:
 h2 = h1 + (h2s − h1)/η = 366.52 + (388.5875 − 366.52)/0.75 = 395.94 kJ/kg
 
 Table:
+
 | State | P (bar) | Temperature | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
 |---|---|---|---|---|---|
 | 1 | 3.73075 | 5°C, saturated vapor | 366.52 | 1.5987 | 0.048235 |
@@ -69,6 +70,7 @@ Table:
 | 2 | 13.023 | Superheated vapor | 395.94 | — | — |
 | 3 | 13.023 | 50°C, saturated liquid | 269.85 | — | — |
 | 4 | 3.73075 | 5°C, saturated mixture | 269.85 | — | — |
+
 
 ## Part C: Calculate R-1234yf system performance
 

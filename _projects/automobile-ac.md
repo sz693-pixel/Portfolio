@@ -61,7 +61,6 @@ Using given equation:
 
 h2 = h1 + (h2s − h1)/η = 366.52 + (388.5875 − 366.52)/0.75 = 395.94 kJ/kg
 
-Table:
 
 | State | P (bar) | Temperature | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
 |---|---|---|---|---|---|

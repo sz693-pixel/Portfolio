@@ -1,5 +1,5 @@
 ---
-title: "MAE 2210 - Automobile Air Conditioning"
+title: "sz 693 MAE 2210 Portfolio Project"
 permalink: /projects/automobile-ac/
 ---
 

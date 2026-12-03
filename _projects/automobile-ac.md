@@ -101,9 +101,9 @@ h2 = h1 + (h2s − h1)/η = 366.52 + (388.5875 − 366.52)/0.75 = 395.94 kJ/kg
 
 7. Operating Pressures:
 
-  Condenser Pressure Change = (13.023 − 13.189)/13.189 x 100% = -1.26% so 1.26% decrease
+Condenser Pressure Change = (13.023 − 13.189)/13.189 x 100% = -1.26% so 1.26% decrease
 
-  Evaporator Pressure Change = (3.73075 − 3.626)/3.626 x 100% = 2.89% increase
+Evaporator Pressure Change = (3.73075 − 3.626)/3.626 x 100% = 2.89% increase
 
 8. R-1234yf must require a higher mass flow rate in order to maintain the same cooling capacity. The compressor displacement must linearly increase by 14.6%.  Compressor power and condenser heat rejection increase whilst the COP decreases. Therefore the valve may have to get re-sized. 
 

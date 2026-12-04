@@ -2,7 +2,8 @@
 title: "sz 693 MAE 2210 Portfolio Project"
 permalink: /projects/automobile-ac/
 ---
-
+## MAE 2210 Final Project
+## Net ID: SZ693
 ## Part A: Determine the R-1234yf operating pressures
 
 From the saturated_temperature tables @ T=5°C :
